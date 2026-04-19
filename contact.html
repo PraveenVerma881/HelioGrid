@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact HelioGrid Solar</title>
+    <meta
+      name="description"
+      content="Contact HelioGrid Solar for project consultations, proposal requests, and solar planning support."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="./index.html">
+          <span class="brand-mark">HG</span>
+          <span>
+            <strong>HelioGrid</strong>
+            <small>Solar Infrastructure</small>
+          </span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="./index.html">Home</a>
+          <a href="./about.html">About</a>
+          <a href="./solutions.html">Solutions</a>
+          <a href="./projects.html">Projects</a>
+          <a class="is-active" href="./contact.html">Contact</a>
+          <a class="button button-primary button-compact" href="#contactForm">Get a proposal</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="page-hero">
+          <div class="page-hero-copy">
+            <p class="eyebrow">Contact and enquiries</p>
+            <h1>Give visitors a proper enquiry flow, not just a generic form.</h1>
+            <p>
+              This page includes contact details, a structured lead form, searchable FAQs,
+              and a local demo history of submitted enquiries from the same browser.
+            </p>
+          </div>
+          <div class="hero-side-panel">
+            <article class="glass-card">
+              <p class="card-label">Primary office</p>
+              <p class="note">8:30 AM to 6:30 PM, Monday to Saturday</p>
+              <strong>+91 90000 12345</strong>
+            </article>
+          </div>
+        </section>
+
+        <section class="page-layout">
+          <div class="contact-grid">
+            <article class="contact-card">
+              <p class="eyebrow">Reach the team</p>
+              <h2>Project discussions, site visits, and proposal requests.</h2>
+              <div class="contact-stack">
+                <div class="contact-row">
+                  <strong>Phone</strong>
+                  <span class="contact-meta">+91 90000 12345</span>
+                </div>
+                <div class="contact-row">
+                  <strong>Email</strong>
+                  <span class="contact-meta">hello@heliogridsolar.com</span>
+                </div>
+                <div class="contact-row">
+                  <strong>Office</strong>
+                  <span class="contact-meta">21 Solar Park Avenue, Energy District</span>
+                </div>
+              </div>
+            </article>
+
+            <form class="form-card" id="contactForm" novalidate>
+              <label>
+                Full name
+                <input type="text" name="name" placeholder="Your name" required />
+              </label>
+              <label>
+                Email address
+                <input type="email" name="email" placeholder="you@example.com" required />
+              </label>
+              <label>
+                Phone number
+                <input type="tel" name="phone" placeholder="+91 98765 43210" required />
+              </label>
+              <label>
+                Interest
+                <select name="interest" required>
+                  <option value="">Select one</option>
+                  <option value="Residential solar">Residential solar</option>
+                  <option value="Commercial solar">Commercial solar</option>
+                  <option value="Battery storage">Battery storage</option>
+                  <option value="AMC and maintenance">AMC and maintenance</option>
+                </select>
+              </label>
+              <label>
+                Preferred callback window
+                <select name="callback" required>
+                  <option value="">Select one</option>
+                  <option value="Morning">Morning</option>
+                  <option value="Afternoon">Afternoon</option>
+                  <option value="Evening">Evening</option>
+                </select>
+              </label>
+              <label>
+                Project details
+                <textarea name="message" rows="5" placeholder="Tell us about your site, usage, or what you want to build." required></textarea>
+              </label>
+              <button class="button button-primary" type="submit">Send enquiry</button>
+              <p id="formFeedback" class="status-text" aria-live="polite"></p>
+            </form>
+          </div>
+
+          <article class="page-section">
+            <p class="eyebrow">FAQ search</p>
+            <h2>Visitors can find answers without leaving the page.</h2>
+            <input class="faq-search" id="faqSearch" type="search" placeholder="Search questions like subsidy, backup, maintenance..." />
+            <div class="faq-list">
+              <details class="faq-item">
+                <summary>How long do solar panels typically last?</summary>
+                <p>Most high-quality systems are designed to perform over 25 years with gradual performance decline.</p>
+              </details>
+              <details class="faq-item">
+                <summary>Does solar work during a power cut?</summary>
+                <p>Standard grid-tied systems switch off during outages unless paired with battery or hybrid backup architecture.</p>
+              </details>
+              <details class="faq-item">
+                <summary>Do I need maintenance every month?</summary>
+                <p>No. Most systems need periodic cleaning, inspection, and monitoring rather than constant intervention.</p>
+              </details>
+              <details class="faq-item">
+                <summary>Can businesses finance a system instead of paying fully upfront?</summary>
+                <p>Yes. Many buyers evaluate solar through phased spending, loans, or internal capex planning.</p>
+              </details>
+            </div>
+          </article>
+
+          <article class="page-section">
+            <p class="eyebrow">Recent demo enquiries</p>
+            <h2>Stored locally in this browser for demo purposes.</h2>
+            <div id="savedSubmissions" class="submission-list">
+              <p class="status-text">Recent enquiries from this browser will appear here.</p>
+            </div>
+          </article>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div>
+          <strong>HelioGrid Solar</strong>
+          <p>Use this contact flow as the public lead intake for the site.</p>
+        </div>
+        <div class="footer-links">
+          <a href="./about.html">About</a>
+          <a href="./solutions.html">Solutions</a>
+          <a href="./projects.html">Projects</a>
+        </div>
+      </footer>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

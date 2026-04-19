@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Extinct Species - HelioGrid</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="site-shell">
+    <section class="page-section">
+      <h2>Extinct/Missing Species</h2>
+      <div id="extinctList" class="project-grid"></div>
+    </section>
+  </div>
+  <script>
+    async function loadSpecies() {
+      const res = await fetch('/api/extinct');
+      const species = await res.json();
+      const list = document.getElementById('extinctList');
+      species.forEach(s => {
+        list.innerHTML += \`<article class="project-card"><h3>\${s.speciesName}</h3><p>\${s.description}</p></article>\`;
+      });
+    }
+    loadSpecies();
+  </script>
+</body>
+</html>

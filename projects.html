@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HelioGrid Solar Projects</title>
+    <meta
+      name="description"
+      content="View HelioGrid-style solar project showcases across residential, commercial, and institutional properties."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="./index.html">
+          <span class="brand-mark">HG</span>
+          <span>
+            <strong>HelioGrid</strong>
+            <small>Solar Infrastructure</small>
+          </span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="./index.html">Home</a>
+          <a href="./about.html">About</a>
+          <a href="./solutions.html">Solutions</a>
+          <a class="is-active" href="./projects.html">Projects</a>
+          <a href="./contact.html">Contact</a>
+          <a class="button button-primary button-compact" href="./contact.html#contactForm">Get a proposal</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="page-hero">
+          <div class="page-hero-copy">
+            <p class="eyebrow">Project portfolio</p>
+            <h1>Case-study style content helps the business feel proven and established.</h1>
+            <p>
+              Use these portfolio cards to show visitors that the company understands different
+              client types, roof constraints, and outcome goals.
+            </p>
+          </div>
+          <div class="hero-side-panel">
+            <article class="glass-card">
+              <p class="card-label">Filters</p>
+              <p class="note">Visitors can browse projects by category to find relevant examples faster.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="page-layout">
+          <article class="filter-bar">
+            <span>Filter projects:</span>
+            <button class="filter-button is-active" type="button" data-filter="all">All</button>
+            <button class="filter-button" type="button" data-filter="residential">Residential</button>
+            <button class="filter-button" type="button" data-filter="commercial">Commercial</button>
+            <button class="filter-button" type="button" data-filter="institutional">Institutional</button>
+          </article>
+
+          <div class="project-grid">
+            <article class="project-card" data-project-category="commercial">
+              <span class="project-tag">Commercial</span>
+              <h3>Warehouse rooftop retrofit</h3>
+              <p>110 kW roof utilization plan designed to reduce daytime utility dependence.</p>
+              <div class="project-meta">
+                <span class="project-stat">110 kW</span>
+                <span class="project-stat">21% annual cost reduction target</span>
+              </div>
+            </article>
+
+            <article class="project-card" data-project-category="residential">
+              <span class="project-tag">Residential</span>
+              <h3>Premium villa hybrid system</h3>
+              <p>Battery-ready setup with priority circuits for comfort during outages.</p>
+              <div class="project-meta">
+                <span class="project-stat">9.2 kW</span>
+                <span class="project-stat">Backup-focused</span>
+              </div>
+            </article>
+
+            <article class="project-card" data-project-category="institutional">
+              <span class="project-tag">Institutional</span>
+              <h3>Campus administration block</h3>
+              <p>Monitoring-first installation shaped around administrative daytime consumption.</p>
+              <div class="project-meta">
+                <span class="project-stat">62 kW</span>
+                <span class="project-stat">Dashboard reporting</span>
+              </div>
+            </article>
+
+            <article class="project-card" data-project-category="commercial">
+              <span class="project-tag">Commercial</span>
+              <h3>Retail plaza solar upgrade</h3>
+              <p>Multi-tenant daytime load analysis with phased deployment planning.</p>
+              <div class="project-meta">
+                <span class="project-stat">84 kW</span>
+                <span class="project-stat">Phase-based rollout</span>
+              </div>
+            </article>
+
+            <article class="project-card" data-project-category="residential">
+              <span class="project-tag">Residential</span>
+              <h3>Townhouse row project</h3>
+              <p>Replicable rooftop package for a neighborhood-style residential cluster.</p>
+              <div class="project-meta">
+                <span class="project-stat">5.4 kW avg.</span>
+                <span class="project-stat">Savings-led design</span>
+              </div>
+            </article>
+
+            <article class="project-card" data-project-category="institutional">
+              <span class="project-tag">Institutional</span>
+              <h3>Health center resilience system</h3>
+              <p>Critical load planning with hybrid backup support and predictable energy use.</p>
+              <div class="project-meta">
+                <span class="project-stat">38 kW</span>
+                <span class="project-stat">Resilience-focused</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="page-section interactive-map-section">
+          <div class="section-heading">
+            <h2>Interactive Installation Map</h2>
+            <p>Explore our project locations and their impact across the region. Each pin represents a HelioGrid installation and clicking it reveals key details about its contribution to clean energy.</p>
+          </div>
+          <div class="map-placeholder">
+            <img src="https://via.placeholder.com/800x400?text=Interactive+Map+Placeholder" alt="Interactive Map Placeholder">
+            <p class="note">An interactive map will be implemented here using a library like Leaflet.js to showcase project locations and their environmental impact.</p>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div>
+          <strong>HelioGrid Solar</strong>
+          <p>Portfolio-driven solar storytelling for stronger buyer trust.</p>
+        </div>
+        <div class="footer-links">
+          <a href="./about.html">About</a>
+          <a href="./solutions.html">Solutions</a>
+          <a href="./projects.html">Projects</a>
+          <a href="./resources.html">Resources</a>
+          <a href="./contact.html">Contact</a>
+        </div>
+      </footer>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

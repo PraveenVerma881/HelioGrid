@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Submit Extinct Species | HelioGrid</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main>
+        <h1>Submit Extinct Species Entry</h1>
+        <form id="extinctSpeciesForm">
+            <input type="text" name="speciesName" placeholder="Species Name" required>
+            <input type="text" name="commonName" placeholder="Common Name">
+            <input type="number" name="lastSeenYear" placeholder="Last Seen Year" required>
+            <textarea name="description" placeholder="Description (Optional)"></textarea>
+            <input type="text" name="imageUrl" placeholder="Image URL (Optional)">
+            <button type="submit">Submit</button>
+        </form>
+        <p id="speciesFeedback"></p>
+        <a href="/">Back Home</a>
+    </main>
+    <script src="extinctSpeciesScript.js"></script>
+</body>
+</html>
